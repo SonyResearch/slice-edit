@@ -9,6 +9,6 @@
 
 ## Demo Video
 
-[![SLICE demo video preview](assets/demo-cover.jpg)](assets/demo.mp4)
+https://github.com/user-attachments/assets/bbeb9e54-7b6b-4712-a104-656071ca1b04
 
-[Watch the demo](assets/demo.mp4) · [Download the MP4](assets/demo.mp4?raw=true)
+[Download the MP4](assets/demo.mp4?raw=true)
